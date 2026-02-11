@@ -1,0 +1,17 @@
+name = "package-detector"
+main = "src/index.ts"
+compatibility_date = "2026-02-10"
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "package_detector"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[vars]
+AUTH_COOKIE_NAME = "packagedetector_session"
+SESSION_TTL_HOURS = "168"
+NPM_REGISTRY_URL = "https://registry.npmjs.org"
+VERSION_SAMPLE_SIZE = "40"
